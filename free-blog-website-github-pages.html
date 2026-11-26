@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Create a Free Blog Website with GitHub Pages (Step by Step) – DigiDost</title>
+<meta name="description" content="Create a free blog or website with GitHub Pages: make a repository, upload your files, turn on Pages and get your site on Google. Beginner-friendly guide.">
+<link rel="canonical" href="https://rchoudhury449-bit.github.io/digidost/free-blog-website-github-pages.html">
+<meta property="og:title" content="How to Create a Free Blog Website with GitHub Pages (Step by Step) – DigiDost">
+<meta property="og:description" content="Create a free blog or website with GitHub Pages: make a repository, upload your files, turn on Pages and get your site on Google. Beginner-friendly guide.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23C6F432'/%3E%3Cpath d='M4 12h3l2.5-6 5 12 2.5-6h3' fill='none' stroke='%230A0A10' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="DigiDost home">
+      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+      DigiDost
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#ai">AI Tools</a>
+      <a href="index.html#mobile">Mobile Tips</a>
+      <a href="index.html#blogging" class="active">Website &amp; Blogging</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="index.html#subscribe" class="btn btn-primary">Subscribe</a>
+    <button class="menu-btn" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="wrap" style="max-width:808px">
+    <div class="tags"><span class="tag bg-orange c-orange">WEBSITE &amp; BLOGGING</span><span class="tag bg-lime c-lime">BEGINNER</span></div>
+    <h1 style="margin-top:18px">How to Create a Free Blog Website with GitHub Pages (Step by Step)</h1>
+    <p>No hosting bill, no server, no coding degree. This is exactly how I put DigiDost online for ₹0 in one evening — and how you can do the same.</p>
+    <p class="meta" style="font-size:15px">Rahul Choudhury · 26 Nov 2026 · 7 min read</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="cover" aria-hidden="true">
+    <div class="orb" style="width:260px;height:260px;background:#7B6CFF;filter:blur(70px);top:20px;left:30px;animation:float 7s ease-in-out infinite"></div>
+    <div class="orb" style="width:200px;height:200px;background:#FF9D5C;filter:blur(70px);opacity:.6;bottom:10px;right:40px;animation:float 9s ease-in-out infinite reverse"></div>
+  </div>
+
+  <p>When I decided to start a blog, the first thing that stopped me was cost. Hosting plans, domains, themes, plugins — everything seemed to need a monthly payment before I had written a single post.</p>
+  <p>Then I found <strong>GitHub Pages</strong>. It lets you host a website for free, directly from your GitHub account. The very site you are reading right now runs on it. In this guide I'll walk you through every step I followed, in the same order.</p>
+
+  <h2>What is GitHub Pages?</h2>
+  <p>GitHub is a website where developers store their code. GitHub Pages is a free feature that takes the HTML files in one of your repositories (a repository is just a project folder on GitHub) and turns them into a live website.</p>
+  <ul>
+    <li><strong>Cost:</strong> free for public repositories.</li>
+    <li><strong>Your address:</strong> <code>username.github.io/project-name</code></li>
+    <li><strong>What you need:</strong> a GitHub account and your website files (HTML, CSS, JS).</li>
+  </ul>
+  <blockquote><strong>Good to know:</strong> GitHub Pages hosts "static" sites — plain HTML pages. That's perfect for a blog, a portfolio or a small business page. It can't run things like WordPress or a database.</blockquote>
+
+  <h2>What you need before you start</h2>
+  <ol>
+    <li>A free GitHub account (sign up at github.com).</li>
+    <li>Your website files. At minimum an <code>index.html</code> — this is the homepage and GitHub looks for it first.</li>
+    <li>About 30 minutes.</li>
+  </ol>
+  <p>For DigiDost I had 10 files: the homepage, a post template, About, Contact and Privacy Policy pages, one CSS file, one JS file, plus <code>sitemap.xml</code> and <code>robots.txt</code> for Google.</p>
+
+  <h2>Step 1: Create a new repository</h2>
+  <ol>
+    <li>Log in to GitHub and click the <strong>+</strong> button at the top right → <strong>New repository</strong>.</li>
+    <li><strong>Repository name:</strong> use something short in small letters, like <code>myblog</code>. This becomes part of your web address.</li>
+    <li><strong>Description:</strong> optional — one line about your site.</li>
+    <li>Choose <strong>Public</strong>. Free GitHub Pages needs a public repository.</li>
+    <li>Click <strong>Create repository</strong>.</li>
+  </ol>
+
+  <h2>Step 2: Upload your website files</h2>
+  <ol>
+    <li>Inside your new repository, click <strong>Add file → Upload files</strong>.</li>
+    <li>Drag in all your files. <strong>Important:</strong> upload the files themselves, not the folder they're in. <code>index.html</code> must sit at the top level of the repository, not inside another folder.</li>
+    <li>Scroll down and click <strong>Commit changes</strong>.</li>
+  </ol>
+  <p>After uploading, you should see your files listed on the repository's main page — <code>index.html</code>, <code>style.css</code> and so on.</p>
+
+  <h2>Step 3: Turn on GitHub Pages</h2>
+  <ol>
+    <li>Open your repository's <strong>Settings</strong> tab.</li>
+    <li>In the left menu, click <strong>Pages</strong>.</li>
+    <li>Under <strong>Source</strong>, keep <strong>Deploy from a branch</strong>.</li>
+    <li>Under <strong>Branch</strong>, choose <code>main</code> and the folder <code>/ (root)</code>, then click <strong>Save</strong>.</li>
+  </ol>
+  <p>Wait a minute or two and refresh. GitHub shows your live link at the top of the Pages screen. Mine was <code>rchoudhury449-bit.github.io/digidost</code>. Open it — your website is live on the internet.</p>
+
+  <h2>Step 4: Tell Google your site exists</h2>
+  <p>A live site doesn't automatically appear in Google search. You have to introduce it, using the free <strong>Google Search Console</strong>.</p>
+  <ol>
+    <li>Go to Google Search Console and click <strong>Add a website</strong>.</li>
+    <li>Choose <strong>URL prefix</strong> and paste your full site address, for example <code>https://username.github.io/myblog/</code>.</li>
+    <li>Pick the <strong>HTML tag</strong> verification method. Google gives you one line of code that starts with <code>&lt;meta name="google-site-verification"</code>.</li>
+    <li>Paste that line inside the <code>&lt;head&gt;</code> section of your <code>index.html</code>, upload the updated file to GitHub, wait 2–3 minutes, then click <strong>Verify</strong>.</li>
+  </ol>
+  <blockquote><strong>Don't delete that tag later.</strong> Google checks for it from time to time. If it disappears from your homepage, you lose your verification.</blockquote>
+
+  <h2>Step 5: Submit your sitemap</h2>
+  <p>A sitemap is a simple file that lists every page on your site, so Google can find them quickly.</p>
+  <ol>
+    <li>In Search Console, open <strong>Sitemaps</strong> from the left menu.</li>
+    <li>Type <code>sitemap.xml</code> in the box and click <strong>Submit</strong>.</li>
+  </ol>
+  <p>You should see "Sitemap submitted successfully". Google will now crawl your pages. For a brand-new site, it can take anywhere from a few days to a couple of weeks before pages start showing up in search — so keep writing while you wait.</p>
+
+  <h2>How to add new blog posts</h2>
+  <p>Each post on a GitHub Pages blog is its own HTML file. My routine looks like this:</p>
+  <ol>
+    <li>Copy the post template and give it a clear, descriptive file name — like this one, <code>free-blog-website-github-pages.html</code>.</li>
+    <li>Write the title, description and content.</li>
+    <li>Add a card linking to it on the homepage, and add its address to <code>sitemap.xml</code>.</li>
+    <li>Upload the changed files to GitHub. The site updates within a minute or two.</li>
+  </ol>
+
+  <h2>Common mistakes to avoid</h2>
+  <ul>
+    <li><strong>Uploading the folder instead of the files</strong> — your site will show a 404 error because <code>index.html</code> isn't at the top level.</li>
+    <li><strong>Making the repository Private</strong> — free Pages hosting only works with Public repositories.</li>
+    <li><strong>Clicking Verify too fast</strong> — give GitHub 2–3 minutes to publish your updated file first.</li>
+    <li><strong>Spaces or capital letters in file names</strong> — use small letters and hyphens: <code>my-first-post.html</code>.</li>
+  </ul>
+
+  <h2>Can you earn money from a GitHub Pages blog?</h2>
+  <p>You can start building content and traffic right away. For Google AdSense, though, you'll generally need your own domain name (like <code>yourname.com</code>) rather than a <code>github.io</code> address. The good news: GitHub Pages lets you connect a custom domain later, so you can start free today and upgrade when your blog is ready — without moving your site anywhere.</p>
+
+  <h2>Conclusion</h2>
+  <p>That's the whole process: create a repository, upload your files, turn on Pages, verify with Google and submit your sitemap. It took me one evening, and the only cost was time.</p>
+  <p>If you get stuck on any step, <a href="contact.html">send me a message</a> — I'm happy to help. And if you want more guides like this, <a href="index.html#subscribe">subscribe to DigiDost</a>.</p>
+
+  <p style="margin-top:48px"><a href="index.html" class="btn btn-ghost">← Back to home</a></p>
+</article>
+</main>
+<footer class="footer">
+  <div class="wrap footer-top">
+    <div>
+      <a href="index.html" class="logo">DigiDost</a>
+      <p>Your digital dost for AI tools, mobile tips and blogging — easy guides for everyone who wants to learn tech the simple way.</p>
+    </div>
+    <div class="footer-cols">
+      <div><span>TOPICS</span><a href="index.html#ai">AI Tools</a><a href="index.html#mobile">Mobile Tips</a><a href="index.html#blogging">Blogging</a></div>
+      <div><span>SITE</span><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></div>
+    </div>
+  </div>
+  <div class="wrap copy">© <span id="year">2026</span> DigiDost. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

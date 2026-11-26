@@ -156,3 +156,4 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;line-height:1.1;margin:0}
 .contact-card{display:flex;flex-direction:column;gap:14px;padding:32px}
 .contact-card h3{font-size:24px}
 .contact-card p{color:var(--muted);margin:0}
+.article code{font-size:.88em;background:#1A1A28;border:1px solid #2A2A3A;border-radius:6px;padding:2px 6px;color:#E4FF8A;word-break:break-word}
