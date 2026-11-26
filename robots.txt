@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rchoudhury449-bit.github.io/digidost/sitemap.xml
