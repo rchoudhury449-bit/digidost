@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Add Your Website to Google Search Console and Get Indexed – DigiDost</title>
+<meta name="description" content="Step-by-step guide to adding your new website to Google Search Console: verify ownership, submit a sitemap, request indexing and fix 'URL is not on Google'.">
+<link rel="canonical" href="https://rchoudhury449-bit.github.io/digidost/google-search-console-guide.html">
+<meta property="og:title" content="How to Add Your Website to Google Search Console and Get Indexed – DigiDost">
+<meta property="og:description" content="Step-by-step guide to adding your new website to Google Search Console: verify ownership, submit a sitemap, request indexing and fix 'URL is not on Google'.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23C6F432'/%3E%3Cpath d='M4 12h3l2.5-6 5 12 2.5-6h3' fill='none' stroke='%230A0A10' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="DigiDost home">
+      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+      DigiDost
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#ai">AI Tools</a>
+      <a href="index.html#mobile">Mobile Tips</a>
+      <a href="index.html#blogging" class="active">Website &amp; Blogging</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="index.html#latest" class="btn btn-primary">Latest posts</a>
+    <button class="menu-btn" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="wrap" style="max-width:808px">
+    <div class="tags"><span class="tag bg-orange c-orange">WEBSITE &amp; BLOGGING</span><span class="tag bg-lime c-lime">BEGINNER</span></div>
+    <h1 style="margin-top:18px">How to Add Your Website to Google Search Console and Get Indexed</h1>
+    <p>Your website is live, but Google doesn't know it exists yet. Here is the exact process I followed to get my new blog verified, submitted and showing on Google.</p>
+    <p class="meta" style="font-size:15px">Rahul Choudhury · 7 Dec 2026 · 8 min read</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="cover" aria-hidden="true">
+    <div class="orb" style="width:260px;height:260px;background:#FF9D5C;filter:blur(80px);opacity:.5;top:20px;left:30px;animation:float 7s ease-in-out infinite"></div>
+    <div class="orb" style="width:200px;height:200px;background:#7B6CFF;filter:blur(70px);bottom:10px;right:40px;animation:float 9s ease-in-out infinite reverse"></div>
+  </div>
+
+  <p>Publishing a website is only half the job. Google doesn't automatically know about a brand-new site, so nobody can find it through search until Google has discovered and "indexed" its pages. <strong>Google Search Console</strong> is the free tool that lets you introduce your site and see how Google treats it.</p>
+  <p>This guide is written for beginners. I built DigiDost on GitHub Pages and went through every step below myself, so I'll also point out the messages that look scary but are actually normal.</p>
+
+  <h2>What is Google Search Console?</h2>
+  <p>Google Search Console (often called GSC) is a free service from Google for website owners. It helps you:</p>
+  <ul>
+    <li>Tell Google your site exists and submit your pages</li>
+    <li>See which pages are indexed (stored in Google's search database)</li>
+    <li>See which searches show your site, how many people click, and at what position</li>
+    <li>Find problems that stop pages from appearing in search</li>
+  </ul>
+  <blockquote><strong>Good to know:</strong> "Indexed" and "ranking" are different. Indexed means Google knows your page. Ranking means where it appears in results. A new page can be indexed and still sit far down the results at first.</blockquote>
+
+  <h2>Before you start</h2>
+  <ol>
+    <li>Your website must be live on the internet and open with a normal link.</li>
+    <li>You need a Google (Gmail) account.</li>
+    <li>You need to be able to edit your homepage, because verification asks you to add one line of code to it.</li>
+  </ol>
+
+  <h2>Step 1: Add your website as a property</h2>
+  <ol>
+    <li>Open <strong>Google Search Console</strong> (search.google.com/search-console) and sign in.</li>
+    <li>Click <strong>Add a website</strong>. You'll see two choices: <strong>Domain</strong> and <strong>URL prefix</strong>.</li>
+    <li>Choose <strong>URL prefix</strong> and paste your full address, for example <code>https://yourname.github.io/myblog/</code>. Click <strong>Continue</strong>.</li>
+  </ol>
+  <p><strong>Which one should you pick?</strong> The <em>Domain</em> option needs access to your domain's DNS settings, which you don't have on a free <code>github.io</code> address. <em>URL prefix</em> works for everyone and is the easiest for beginners. Copy the address exactly, including <code>https://</code> and the trailing slash.</p>
+
+  <h2>Step 2: Verify that you own the site</h2>
+  <p>Google needs proof that the site is yours. The simplest method is the <strong>HTML tag</strong>:</p>
+  <ol>
+    <li>On the verification screen, open <strong>HTML tag</strong>. You'll see one line that starts with <code>&lt;meta name="google-site-verification"</code>.</li>
+    <li>Copy that whole line.</li>
+    <li>Open your homepage file (<code>index.html</code>) and paste the line inside the <code>&lt;head&gt;</code> section, anywhere before <code>&lt;/head&gt;</code>.</li>
+    <li>Save and upload the updated file to your website. On GitHub Pages, wait 2–3 minutes for the site to update.</li>
+    <li>Go back to Search Console and click <strong>Verify</strong>.</li>
+  </ol>
+  <p>You should see <strong>"Ownership verified"</strong>. If it fails, wait a couple of minutes and click Verify again — the old version of your page may still be showing.</p>
+  <blockquote><strong>Never delete that line.</strong> Google re-checks it from time to time. If it disappears from your homepage, you lose verification and have to repeat the step. When you update your homepage later, keep the tag.</blockquote>
+
+  <h2>Step 3: Create and submit a sitemap</h2>
+  <p>A sitemap is a simple file named <code>sitemap.xml</code> that lists the pages of your site. It helps Google find all of them quickly.</p>
+  <ol>
+    <li>Create a <code>sitemap.xml</code> file that lists the full link of each page (many website builders and plugins create this for you).</li>
+    <li>Upload it to the main folder of your site, next to <code>index.html</code>.</li>
+    <li>In Search Console, open <strong>Sitemaps</strong> in the left menu, type <code>sitemap.xml</code> in the box and click <strong>Submit</strong>.</li>
+  </ol>
+  <p>A message like <strong>"Sitemap submitted successfully"</strong> means it worked. Add each new post to the sitemap, and re-upload it, whenever you publish.</p>
+
+  <h2>Step 4: Request indexing for your important pages</h2>
+  <p>You don't have to wait for Google to find each page by itself. You can ask it to look at a specific page:</p>
+  <ol>
+    <li>Paste the full link of the page into the search bar at the top of Search Console ("Inspect any URL").</li>
+    <li>For a brand-new page you'll probably see <strong>"URL is not on Google"</strong> with a reason like <em>"URL is unknown to Google"</em>. <strong>This is normal</strong> — it only means Google hasn't seen the page yet.</li>
+    <li>Click <strong>Request indexing</strong>. After a minute or two you'll see <strong>"Indexing requested"</strong>.</li>
+  </ol>
+  <p>Do this once per page. Clicking again and again doesn't move you up the queue, and there's a daily limit on how many requests you can send.</p>
+
+  <h2>Step 5: Check whether your page is on Google</h2>
+  <ul>
+    <li><strong>Quick check:</strong> search Google for <code>site:yourname.github.io/myblog</code>. Pages that appear are indexed.</li>
+    <li><strong>Exact check:</strong> inspect the page's URL in Search Console again. <strong>"URL is on Google"</strong> means it's indexed.</li>
+    <li><strong>Overview:</strong> open <strong>Pages</strong> (under Indexing) to see how many pages are indexed and why others are not.</li>
+  </ul>
+  <p>For my first post, it took about three days from requesting indexing to showing up on Google. That's a quick example, not a promise — it can take from a few days to a few weeks for a new site.</p>
+
+  <h2>How to read the Performance report</h2>
+  <p>Once your pages are indexed and people start seeing them, <strong>Performance</strong> shows four numbers:</p>
+  <ul>
+    <li><strong>Clicks</strong> — how many people clicked your page in search results</li>
+    <li><strong>Impressions</strong> — how many times your page appeared in search results</li>
+    <li><strong>CTR</strong> — clicks divided by impressions</li>
+    <li><strong>Average position</strong> — roughly where you appear (1 is the top)</li>
+  </ul>
+  <p>Open the <strong>Queries</strong> tab to see the exact words people searched. Those words are free topic ideas for your next posts.</p>
+
+  <h2>Why isn't my page indexed? Common reasons</h2>
+  <ul>
+    <li><strong>It's just new.</strong> The most common reason by far. Give it several days and keep publishing.</li>
+    <li><strong>A "noindex" tag.</strong> If the page contains <code>&lt;meta name="robots" content="noindex"&gt;</code>, Google is told to skip it. Remove it from pages you want in search (keep it only on templates and drafts).</li>
+    <li><strong>robots.txt blocks it.</strong> Check that your <code>robots.txt</code> doesn't have <code>Disallow: /</code>.</li>
+    <li><strong>No links to the page.</strong> Link every new post from your homepage and from related posts so Google can reach it.</li>
+    <li><strong>Thin or copied content.</strong> Very short, copied or near-duplicate pages are often skipped. Write helpful, original posts.</li>
+    <li><strong>Wrong link.</strong> A <code>http://</code> vs <code>https://</code> mix-up, or a typo in the address, can make verification or inspection fail.</li>
+  </ul>
+  <p>You may also see statuses like <em>"Discovered – currently not indexed"</em> or <em>"Crawled – currently not indexed"</em>. These mean Google knows the page but hasn't added it yet. For new sites this often fixes itself over time as you add more quality content.</p>
+
+  <h2>A simple routine after setup</h2>
+  <ol>
+    <li>Publish a new post.</li>
+    <li>Add it to your homepage and <code>sitemap.xml</code>, and upload the files.</li>
+    <li>Inspect the new link in Search Console and click <strong>Request indexing</strong>.</li>
+    <li>Once a week, check <strong>Pages</strong> and <strong>Performance</strong>.</li>
+  </ol>
+
+  <h2>Conclusion</h2>
+  <p>Search Console takes about 15 minutes to set up: add the property, verify with the HTML tag, submit your sitemap and request indexing. After that, your job is to keep publishing useful posts and check back once a week.</p>
+  <p>Haven't built your site yet? Start with my guide <a href="free-blog-website-github-pages.html">How to Create a Free Blog Website with GitHub Pages</a>. Stuck on a step? <a href="contact.html">Send me a message</a>.</p>
+
+  <p style="margin-top:48px"><a href="index.html" class="btn btn-ghost">← Back to home</a></p>
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-top">
+    <div>
+      <a href="index.html" class="logo">DigiDost</a>
+      <p>Your digital dost for AI tools, mobile tips and blogging — easy guides for everyone who wants to learn tech the simple way.</p>
+    </div>
+    <div class="footer-cols">
+      <div><span>TOPICS</span><a href="index.html#ai">AI Tools</a><a href="index.html#mobile">Mobile Tips</a><a href="index.html#blogging">Blogging</a></div>
+      <div><span>SITE</span><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></div>
+    </div>
+  </div>
+  <div class="wrap copy">© <span id="year">2026</span> DigiDost. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
